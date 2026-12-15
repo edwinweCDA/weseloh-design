@@ -571,9 +571,10 @@
       {x:0, y:0, scale:1, ease:'power2.out',
       scrollTrigger:{trigger:'#hero', start:'top top', end:'bottom top', scrub:true, invalidateOnRefresh:true}});
     // leave as the closing section arrives
-    // explicit start values: a plain .to() captured the hero's peek position as its start,
-    // so scrolling back up from the contact section sent the laptop below the fold
-    gsap.fromTo(laptop, {y:0, opacity:1}, {y:()=>-window.innerHeight*0.6, opacity:0, ease:'power1.in', immediateRender:false,
+    // the exit animates the stage (the laptop's fixed container), never the laptop itself:
+    // two scroll animations on the laptop's y fought each other, which either stranded the laptop
+    // below the fold on the way back up, or reset the hero peek to the middle of the screen on load
+    gsap.fromTo(stage, {y:0, opacity:1}, {y:()=>-window.innerHeight*0.6, opacity:0, ease:'power1.in', immediateRender:false,
       scrollTrigger:{trigger:'#contact', start:'top bottom', end:'top center', scrub:true, invalidateOnRefresh:true}});
 
     // screens: each new screen wipes up from the bottom edge while the old one sinks back and dims,
