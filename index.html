@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edwin Weseloh · Product Designer</title>
+<meta name="description" content="Product designer, 10+ years across fintech and AI. A short reel of recent work: Skematic, Magic Mirror, Decipher, Borrower Portal and investor.loan.">
+<link rel="canonical" href="https://weseloh.design/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://weseloh.design/">
+<meta property="og:title" content="Edwin Weseloh · Product Designer">
+<meta property="og:description" content="Product designer, 10+ years across fintech and AI. A short reel of recent work: Skematic, Magic Mirror, Decipher, Borrower Portal and investor.loan.">
+<meta property="og:image" content="https://weseloh.design/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Edwin Weseloh · Product Designer">
+<meta name="twitter:description" content="Product designer, 10+ years across fintech and AI. A short reel of recent work: Skematic, Magic Mirror, Decipher, Borrower Portal and investor.loan.">
+<meta name="twitter:image" content="https://weseloh.design/og.jpg">
+<meta name="theme-color" content="#f4f0e8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,340;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  /* ether.fi-style scroll story · desktop focus.
+     Motion pass: inertia scroll (Lenis), eased rise-to-pin, and screens that wipe in step with the scroll. */
+  :root{
+    --bg:#f4f0e8; --ink:#17150f; --muted:#6c655a; --faint:#a7a091; --line:#e5dfd1;
+    --card:#ece7dc; --frame:#1b1b1e;
+    --display:"Fraunces", Georgia, serif;
+    --sans:"Inter", system-ui, sans-serif;
+    color-scheme:light;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html.lenis, html.lenis body{height:auto;}
+  .lenis.lenis-smooth{scroll-behavior:auto !important;}
+  .lenis.lenis-stopped{overflow:clip;}
+  body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.55;
+    -webkit-font-smoothing:antialiased;overflow-x:hidden;}
+  a{color:inherit;text-decoration:none;}
+  .display{font-family:var(--display);font-weight:340;letter-spacing:-0.015em;line-height:1.04;}
+  .pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--ink);border-radius:999px;
+    padding:12px 24px;font-size:13.5px;font-weight:500;transition:background .25s ease,color .25s ease;cursor:pointer;}
+  .pill:hover{background:var(--ink);color:var(--bg);}
+  .eyebrow{font-size:11.5px;letter-spacing:0.16em;text-transform:uppercase;color:var(--faint);font-weight:500;}
+
+  .nav{position:fixed;top:0;left:0;right:0;z-index:40;display:flex;justify-content:space-between;align-items:center;
+    padding:22px clamp(28px,5vw,72px);}
+  .nav .brand{font-family:var(--display);font-weight:600;font-size:18px;letter-spacing:-0.01em;}
+  .nav .links{display:flex;gap:22px;font-size:13px;color:var(--muted);}
+  .nav .links a:hover{color:var(--ink);}
+
+  .banner{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);z-index:45;max-width:92vw;
+    background:rgba(23,21,15,.9);color:#efe9dc;font-size:11px;padding:8px 14px;border-radius:999px;
+    backdrop-filter:blur(6px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+
+  .hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;
+    padding:0 24px 26vh;position:relative;}
+  .hero h1{font-size:clamp(44px,8.2vw,108px);max-width:14ch;will-change:transform,opacity;}
+  .hero h1 em{font-style:italic;color:var(--muted);}
+  .hero .lede{margin-top:24px;color:var(--muted);font-size:clamp(15px,1.7vw,19px);max-width:48ch;will-change:transform,opacity;}
+
+  /* fixed device layer */
+  .story{position:relative;}
+  .stage{position:fixed;inset:0;z-index:5;pointer-events:none;}
+  body.nogsap .stage{opacity:0;transition:opacity .5s ease;}
+  body.nogsap .stage.live{opacity:1;}
+
+  /* laptop: resting (full) position clears the copy; it grows into place from a pivot in the left gutter */
+  .laptop{position:absolute;top:50%;left:40vw;width:min(54vw,900px);
+    transform:translateY(-50%);transform-origin:center center;will-change:transform;}
+  .laptop .lid{position:relative;width:100%;aspect-ratio:16/10;background:var(--frame);border-radius:16px;
+    padding:11px 11px 13px;box-shadow:0 44px 100px -46px rgba(0,0,0,.52), inset 0 0 0 1px rgba(255,255,255,.06);}
+  .laptop .cam{position:absolute;top:5px;left:50%;transform:translateX(-50%);width:5px;height:5px;border-radius:50%;background:#45454b;}
+  .laptop .screen{position:relative;width:100%;height:100%;border-radius:7px;overflow:hidden;background:#0c0c0e;isolation:isolate;}
+  .laptop .base{position:relative;width:118%;left:-9%;height:15px;margin-top:-2px;border-radius:0 0 13px 13px;
+    background:linear-gradient(#2a2a2e,#1b1b1e);box-shadow:0 24px 40px -20px rgba(0,0,0,.42);}
+  .laptop .base::after{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:12%;height:5px;
+    border-radius:0 0 7px 7px;background:#121214;}
+  .phone{display:none;} /* retained for the mobile pass */
+
+  /* stacked screen layers: each beat's screen wipes up over the last, in step with the scroll */
+  .layer{position:absolute;inset:0;overflow:hidden;will-change:clip-path;}
+  .layer .inner{position:absolute;inset:0;transform-origin:50% 40%;will-change:transform;}
+  .layer .dim{position:absolute;inset:0;background:#0c0c0e;opacity:0;pointer-events:none;z-index:5;}
+
+  .scr-tag{position:absolute;top:12px;right:12px;z-index:4;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;
+    background:rgba(0,0,0,.5);color:#d8d2c5;padding:3px 9px;border-radius:999px;}
+  .scr-tag.real{background:rgba(32,110,90,.8);color:#eafff6;}
+
+  .mmloop{position:absolute;inset:0;background:#0c0c0e;}
+  .mmloop img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform-origin:50% 50%;backface-visibility:hidden;}
+  .mmloop .fa{opacity:1;transform:scale(1);transition:opacity .5s ease .55s, transform 1.05s cubic-bezier(.5,0,.3,1);}
+  .mmloop .fb{opacity:0;transform:scale(.4);transition:opacity .7s ease .2s, transform 1.15s cubic-bezier(.3,1.06,.38,1);}
+  .mmloop.on .fa{opacity:0;transform:scale(.4);}
+  .mmloop.on .fb{opacity:1;transform:scale(1);}
+
+  .demoscreen{position:absolute;inset:0;background:radial-gradient(130% 120% at 50% 0%, #26262b, #131316);
+    display:flex;flex-direction:column;justify-content:center;align-items:center;gap:14px;overflow:hidden;color:#cfcabd;}
+  .demoscreen .skel{position:absolute;inset:0;padding:7% 8%;display:flex;flex-direction:column;gap:3%;opacity:.5;}
+  .demoscreen .skrow{height:3.2%;border-radius:999px;background:linear-gradient(90deg,#34343a,#44444c,#34343a);
+    background-size:200% 100%;animation:sh 2.4s linear infinite;}
+  .demoscreen .skblock{flex:1;border-radius:2.4%;background:linear-gradient(90deg,#2e2e34,#3a3a42,#2e2e34);
+    background-size:200% 100%;animation:sh 2.4s linear infinite;margin:1.6% 0;}
+  @keyframes sh{0%{background-position:200% 0}100%{background-position:-200% 0}}
+  .w40{width:40%}.w55{width:55%}.w70{width:70%}.w30{width:30%}
+  .demoscreen .scan{position:absolute;left:0;right:0;height:22%;z-index:2;
+    background:linear-gradient(180deg,transparent,rgba(255,255,255,.07),transparent);animation:scan 3.4s ease-in-out infinite;}
+  @keyframes scan{0%{top:-22%}100%{top:100%}}
+  .demoscreen .label{position:relative;z-index:3;display:flex;flex-direction:column;align-items:center;gap:5px;text-align:center;
+    background:rgba(12,12,14,.5);padding:15px 22px;border-radius:14px;backdrop-filter:blur(2px);}
+  .demoscreen .label .pl{display:flex;align-items:center;gap:9px;font-family:var(--display);font-size:clamp(15px,1.4vw,21px);color:#efe9dc;}
+  .demoscreen .label .pl .play{width:24px;height:24px;border-radius:50%;border:1px solid #6f6a60;display:grid;place-items:center;font-size:10px;}
+  .demoscreen .label small{font-size:11px;letter-spacing:.06em;color:#8e887c;}
+
+  /* beats: copy on the left only; the big laptop owns the centre-right */
+  .beat{min-height:116vh;display:flex;align-items:center;position:relative;z-index:8;pointer-events:none;
+    padding:0 clamp(28px,5vw,84px);max-width:1600px;margin:0 auto;}
+  .beat .copy{pointer-events:auto;max-width:min(31vw,340px);opacity:0;transform:translateY(34px);will-change:opacity,transform;}
+  .beat .copy h2{font-size:clamp(36px,4.2vw,58px);margin:16px 0 20px;}
+  .beat .copy p.sub{color:var(--muted);font-size:16px;margin-bottom:26px;line-height:1.6;}
+  body.nogsap .beat .copy{transition:opacity .6s ease, transform .6s ease;}
+  body.nogsap .beat.active .copy{opacity:1;transform:none;}
+
+  .outro{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;
+    padding:0 24px;position:relative;z-index:8;background:var(--bg);}
+  .outro h2{font-size:clamp(36px,6vw,78px);max-width:16ch;}
+  .outro .sub{color:var(--muted);margin:20px 0 30px;font-size:17px;max-width:40ch;}
+  .outro .meta{margin-top:42px;font-size:12px;color:var(--faint);letter-spacing:.04em;}
+
+  /* review tools: device preview (14-inch laptop over 6.5-inch phone). Never shown inside the embedded copies. */
+  body.previewing{overflow:hidden;background:#dedad1;}
+  body.previewing > *:not(#pv){display:none !important;}
+  body.embedded .banner, body.embedded #pvOpen{display:none !important;}
+  #pvOpen{position:fixed;right:16px;bottom:14px;z-index:46;font:500 11px/1 var(--sans);letter-spacing:.02em;
+    background:var(--ink);color:#efe9dc;border:0;border-radius:999px;padding:9px 14px;cursor:pointer;}
+  #pv{position:fixed;inset:0;overflow:auto;background:#dedad1;color:var(--ink);font-family:var(--sans);}
+  #pv .bar{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:10px;
+    padding:10px 16px;background:rgba(222,218,209,.92);backdrop-filter:blur(6px);border-bottom:1px solid #cfc9bc;}
+  #pv .bar b{font-family:var(--display);font-weight:500;font-size:15px;}
+  #pv .bar .acts{display:flex;gap:6px;}
+  #pv button{font:500 12px/1 var(--sans);border:1px solid var(--ink);background:transparent;color:var(--ink);
+    border-radius:999px;padding:8px 12px;cursor:pointer;}
+  #pv button:hover{background:var(--ink);color:var(--bg);}
+  #pv .dev{padding:14px 16px 6px;}
+  #pv .lbl{display:flex;justify-content:space-between;font-size:11.5px;color:var(--muted);margin-bottom:8px;}
+  #pv .lbl span:first-child{color:var(--ink);font-weight:500;}
+  #pv .vp{position:relative;margin:0 auto;border-radius:10px;overflow:hidden;background:#000;
+    box-shadow:0 0 0 6px #1b1b1e, 0 18px 40px -18px rgba(0,0,0,.45);}
+  #pv .vp.ph{border-radius:22px;box-shadow:0 0 0 7px #1b1b1e, 0 18px 40px -18px rgba(0,0,0,.45);}
+  #pv iframe{position:absolute;top:0;left:0;border:0;transform-origin:0 0;background:var(--bg);}
+  #pv .note{font-size:11px;color:var(--muted);text-align:center;padding:4px 16px 22px;}
+
+  /* expand detail: copy slides off left, laptop grows to full size at centre */
+  button.pill{font-family:inherit;background:transparent;color:var(--ink);}
+  .xp{gap:10px;padding:11px 20px 11px 16px;}
+  .xp .xi{width:17px;height:17px;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;overflow:visible;}
+  .xp .xa{transform-box:fill-box;transform-origin:center;transition:transform .55s cubic-bezier(.2,.8,.2,1);}
+  .xp[aria-expanded="true"] .xa{transform:rotate(180deg);}
+  .lx{position:relative;transform-origin:center center;will-change:transform;}
+  .copy .cx, .copy .xp{will-change:transform,opacity;}
+  .dock{position:fixed;left:clamp(28px,5vw,72px);bottom:22px;z-index:47;background:var(--bg);opacity:0;visibility:hidden;transform:translateY(10px);
+    transition:opacity .4s ease, transform .5s cubic-bezier(.2,.8,.2,1), visibility 0s linear .5s, background .25s ease, color .25s ease;}
+  body.expanded .dock{opacity:1;visibility:visible;transform:none;transition:opacity .45s ease .35s, transform .6s cubic-bezier(.2,.8,.2,1) .35s, visibility 0s, background .25s ease, color .25s ease;}
+  .banner{transition:opacity .3s ease;}
+  body.expanded .banner{opacity:0;}
+
+  @media (pointer:coarse){ html, body{touch-action:none; overscroll-behavior:none;} }
+
+  /* mobile hold-to-zoom */
+  .hold{display:none;gap:10px;padding:10px 20px 10px 14px;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;touch-action:none;}
+  .hi{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;overflow:visible;}
+  .hi .hr{stroke-width:1.3;opacity:.55;}
+  .hold.pressing{background:var(--ink);color:var(--bg);}
+  .hhint{position:fixed;top:16px;left:50%;z-index:48;display:flex;align-items:center;gap:9px;white-space:nowrap;
+    font-size:12px;font-weight:500;color:var(--ink);background:rgba(244,240,232,.86);backdrop-filter:blur(8px);
+    border:1px solid rgba(23,21,15,.12);border-radius:999px;padding:8px 14px 8px 11px;
+    opacity:0;transform:translate(-50%,-8px);pointer-events:none;transition:opacity .35s ease, transform .45s cubic-bezier(.2,.8,.2,1);}
+  .hhint .hi{width:18px;height:18px;}
+  .hhint.on{opacity:1;transform:translate(-50%,0);}
+  .hhint.on .hl{animation:nudgeL 1.6s ease-in-out infinite;}
+  .hhint.on .hrr{animation:nudgeR 1.6s ease-in-out infinite;}
+  @keyframes nudgeL{0%,100%{transform:translateX(0)}50%{transform:translateX(-1.6px)}}
+  @keyframes nudgeR{0%,100%{transform:translateX(0)}50%{transform:translateX(1.6px)}}
+  .nav{transition:opacity .3s ease;}
+  body.holding .nav{opacity:0;}
+  .scr-tag{transition:opacity .25s ease;}
+  body.holding .scr-tag{opacity:0;}
+
+  /* mobile: its own layout. Laptop pinned in the upper part of the screen, copy centred beneath it. */
+  @media (max-width:760px){
+    .nav{padding:18px 22px;}
+    .nav .links{gap:16px;}
+    .hero{padding:0 22px 30vh;}
+    .hero h1{font-size:clamp(40px,12vw,64px);}
+    .hero .lede{font-size:15.5px;max-width:32ch;}
+    .laptop{left:12vw;width:76vw;top:35%;}
+    .laptop .lid{border-radius:11px;padding:7px 7px 9px;}
+    .laptop .base{height:10px;}
+    .beat{min-height:116vh;align-items:flex-start;justify-content:center;padding:64vh 26px 0;text-align:center;}
+    .beat .copy{max-width:min(86vw,420px);margin:0 auto;}
+    .beat .copy h2{font-size:clamp(34px,10vw,46px);margin:12px 0 14px;}
+    .beat .copy p.sub{font-size:15px;margin-bottom:22px;}
+    .scr-tag{top:7px;right:7px;font-size:8.5px;}
+    .demoscreen .label{padding:10px 14px;}
+    .demoscreen .label small{display:none;}
+    .dock{left:50%;transform:translate(-50%,10px);}
+    body.expanded .dock{transform:translate(-50%,0);}
+    .banner{display:none;}
+    #pvOpen{display:none;}
+    .copy .xp{display:none;}
+    .hold{display:inline-flex;}
+  }
+
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;}
+    .beat .copy{opacity:1!important;transform:none!important;}
+  }
+</style>
+</head>
+<body>
+<script>
+  /* Device preview: the page loads itself twice in frames sized like a 14-inch laptop and a 6.5-inch phone.
+     Copies inside those frames are named ss-embed-* and run as the normal page. */
+  {
+    const EMBED = window.name.indexOf('ss-embed')===0;
+    // preview is a desktop review tool: on by default only with a mouse on a wide screen, so a phone gets the real page
+    let on = matchMedia('(min-width:761px) and (pointer:fine)').matches;
+    try{ const v = localStorage.getItem('ssPreview'); if(v==='1') on = true; if(v==='0') on = false; }catch(e){}
+    if(!matchMedia('(pointer:fine)').matches) on = false;
+    window.__EMBED = EMBED;
+    window.__PREVIEW = false;
+    if(EMBED) document.body.classList.add('embedded');
+    if(window.__PREVIEW) document.body.classList.add('previewing');
+  }
+</script>
+
+  <nav class="nav">
+    <div class="brand">Edwin Weseloh</div>
+    <div class="links"><a href="#story">Work</a><a href="mailto:edwinwe@gmail.com">Contact</a><a href="https://www.linkedin.com/in/eweseloh">LinkedIn</a></div>
+  </nav>
+
+
+  <button class="pill xp dock" id="xDock" type="button" aria-expanded="true"><svg class="xi" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 20.5H5A2 2 0 0 1 3 18.5V5A2 2 0 0 1 5 3h13.5a2 2 0 0 1 2 2v5.5"/><rect x="13" y="13.5" width="8" height="7" rx="1.6"/><g class="xa"><path d="M10.5 10.5 6.5 6.5"/><path d="M6.5 10V6.5H10"/></g></svg><span class="xl">Collapse detail</span></button>
+
+  <div class="hhint" id="hHint" aria-hidden="true"><svg class="hi" viewBox="0 0 24 24" aria-hidden="true"><circle class="hr" cx="12" cy="6.4" r="3.9"/><path d="M10.4 14.2V6.6a1.6 1.6 0 0 1 3.2 0v5.3l3.6.7a2 2 0 0 1 1.6 2.2l-.6 4.2a2.5 2.5 0 0 1-2.5 2.1h-3.5a2.5 2.5 0 0 1-2-1l-2.7-3.6a1.4 1.4 0 0 1 2.1-1.8z"/><g class="hl"><path d="M5.4 6.4H1.6"/><path d="M3.2 4.8 1.6 6.4 3.2 8"/></g><g class="hrr"><path d="M18.6 6.4h3.8"/><path d="M20.8 4.8l1.6 1.6-1.6 1.6"/></g></svg><span id="hHintTx">Slide left and right to look around</span></div>
+
+  <section class="hero" id="hero">
+    <h1 class="display">High-stakes software,<br>made to <em>feel calm.</em></h1>
+    <p class="lede">Product designer, 10+ years across fintech and AI. One account of the work. Scroll through it.</p>
+  </section>
+
+  <section class="story" id="story">
+    <div class="stage" id="stage">
+      <div class="laptop" id="laptop">
+        <div class="lx" id="lx"><div class="lid"><div class="cam"></div><div class="screen" id="laptopScreen"></div></div>
+        <div class="base"></div></div>
+      </div>
+      <div class="phone" id="phone"><div class="screen" id="phoneScreen"></div></div>
+    </div>
+
+    <div class="beats">
+      <div class="beat" data-device="laptop" data-screen="skmbrand">
+        <div class="copy">
+          <div class="eyebrow cx">BLDG · AWS partnership</div>
+          <h2 class="display cx">Skematic</h2>
+          <p class="sub cx">Principal UI designer on an AWS partnership-readiness tool: a structured assessment with an AI assistant layered over it.</p>
+          <button class="pill xp" type="button" aria-expanded="false"><svg class="xi" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 20.5H5A2 2 0 0 1 3 18.5V5A2 2 0 0 1 5 3h13.5a2 2 0 0 1 2 2v5.5"/><rect x="13" y="13.5" width="8" height="7" rx="1.6"/><g class="xa"><path d="M10.5 10.5 6.5 6.5"/><path d="M6.5 10V6.5H10"/></g></svg><span class="xl">Expand detail</span></button>
+          <div class="pill hold" aria-hidden="true"><svg class="hi" viewBox="0 0 24 24" aria-hidden="true"><circle class="hr" cx="12" cy="6.4" r="3.9"/><path d="M10.4 14.2V6.6a1.6 1.6 0 0 1 3.2 0v5.3l3.6.7a2 2 0 0 1 1.6 2.2l-.6 4.2a2.5 2.5 0 0 1-2.5 2.1h-3.5a2.5 2.5 0 0 1-2-1l-2.7-3.6a1.4 1.4 0 0 1 2.1-1.8z"/><g class="hl"><path d="M5.4 6.4H1.6"/><path d="M3.2 4.8 1.6 6.4 3.2 8"/></g><g class="hrr"><path d="M18.6 6.4h3.8"/><path d="M20.8 4.8l1.6 1.6-1.6 1.6"/></g></svg><span>Hold anywhere to expand</span></div>
+        </div>
+      </div>
+
+      <div class="beat" data-device="laptop" data-screen="skematic">
+        <div class="copy">
+          <div class="eyebrow cx">BLDG · Skematic · Product UX</div>
+          <h2 class="display cx">Partner<br>pathways</h2>
+          <p class="sub cx">I led this flow with a designer on my team and built the prototype: pathways that turn AWS partnership goals into tasks, with an AI assistant and a timeline to plan them.</p>
+          <button class="pill xp" type="button" aria-expanded="false"><svg class="xi" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 20.5H5A2 2 0 0 1 3 18.5V5A2 2 0 0 1 5 3h13.5a2 2 0 0 1 2 2v5.5"/><rect x="13" y="13.5" width="8" height="7" rx="1.6"/><g class="xa"><path d="M10.5 10.5 6.5 6.5"/><path d="M6.5 10V6.5H10"/></g></svg><span class="xl">Expand detail</span></button>
+          <div class="pill hold" aria-hidden="true"><svg class="hi" viewBox="0 0 24 24" aria-hidden="true"><circle class="hr" cx="12" cy="6.4" r="3.9"/><path d="M10.4 14.2V6.6a1.6 1.6 0 0 1 3.2 0v5.3l3.6.7a2 2 0 0 1 1.6 2.2l-.6 4.2a2.5 2.5 0 0 1-2.5 2.1h-3.5a2.5 2.5 0 0 1-2-1l-2.7-3.6a1.4 1.4 0 0 1 2.1-1.8z"/><g class="hl"><path d="M5.4 6.4H1.6"/><path d="M3.2 4.8 1.6 6.4 3.2 8"/></g><g class="hrr"><path d="M18.6 6.4h3.8"/><path d="M20.8 4.8l1.6 1.6-1.6 1.6"/></g></svg><span>Hold anywhere to expand</span></div>
+        </div>
+      </div>
+
+      <div class="beat" data-device="laptop" data-screen="magic">
+        <div class="copy">
+          <div class="eyebrow cx">BLDG · AI security · 2025</div>
+          <h2 class="display cx">Magic Mirror</h2>
+          <p class="sub cx">A 0→1 AI security product. I built a lean design system from scratch and the go-to-market homepage with the CMO.</p>
+          <button class="pill xp" type="button" aria-expanded="false"><svg class="xi" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 20.5H5A2 2 0 0 1 3 18.5V5A2 2 0 0 1 5 3h13.5a2 2 0 0 1 2 2v5.5"/><rect x="13" y="13.5" width="8" height="7" rx="1.6"/><g class="xa"><path d="M10.5 10.5 6.5 6.5"/><path d="M6.5 10V6.5H10"/></g></svg><span class="xl">Expand detail</span></button>
+          <div class="pill hold" aria-hidden="true"><svg class="hi" viewBox="0 0 24 24" aria-hidden="true"><circle class="hr" cx="12" cy="6.4" r="3.9"/><path d="M10.4 14.2V6.6a1.6 1.6 0 0 1 3.2 0v5.3l3.6.7a2 2 0 0 1 1.6 2.2l-.6 4.2a2.5 2.5 0 0 1-2.5 2.1h-3.5a2.5 2.5 0 0 1-2-1l-2.7-3.6a1.4 1.4 0 0 1 2.1-1.8z"/><g class="hl"><path d="M5.4 6.4H1.6"/><path d="M3.2 4.8 1.6 6.4 3.2 8"/></g><g class="hrr"><path d="M18.6 6.4h3.8"/><path d="M20.8 4.8l1.6 1.6-1.6 1.6"/></g></svg><span>Hold anywhere to expand</span></div>
+        </div>
+      </div>
+
+      <div class="beat" data-device="laptop" data-screen="mmpolicy">
+        <div class="copy">
+          <div class="eyebrow cx">BLDG · Magic Mirror · Product UX</div>
+          <h2 class="display cx">Policy<br>builder</h2>
+          <p class="sub cx">I designed the flow security teams use to set what each department can share with AI, down to which agents and MCP servers are allowed.</p>
+          <button class="pill xp" type="button" aria-expanded="false"><svg class="xi" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 20.5H5A2 2 0 0 1 3 18.5V5A2 2 0 0 1 5 3h13.5a2 2 0 0 1 2 2v5.5"/><rect x="13" y="13.5" width="8" height="7" rx="1.6"/><g class="xa"><path d="M10.5 10.5 6.5 6.5"/><path d="M6.5 10V6.5H10"/></g></svg><span class="xl">Expand detail</span></button>
+          <div class="pill hold" aria-hidden="true"><svg class="hi" viewBox="0 0 24 24" aria-hidden="true"><circle class="hr" cx="12" cy="6.4" r="3.9"/><path d="M10.4 14.2V6.6a1.6 1.6 0 0 1 3.2 0v5.3l3.6.7a2 2 0 0 1 1.6 2.2l-.6 4.2a2.5 2.5 0 0 1-2.5 2.1h-3.5a2.5 2.5 0 0 1-2-1l-2.7-3.6a1.4 1.4 0 0 1 2.1-1.8z"/><g class="hl"><path d="M5.4 6.4H1.6"/><path d="M3.2 4.8 1.6 6.4 3.2 8"/></g><g class="hrr"><path d="M18.6 6.4h3.8"/><path d="M20.8 4.8l1.6 1.6-1.6 1.6"/></g></svg><span>Hold anywhere to expand</span></div>
+        </div>
+      </div>
+
+      <div class="beat" data-device="laptop" data-screen="decipher">
+        <div class="copy">
+          <div class="eyebrow cx">FINRA · Rebuilt with placeholder data</div>
+          <h2 class="display cx">Decipher</h2>
+          <p class="sub cx">Investigators map connections across a knowledge graph. I designed Work Items, the filtering that narrows a graph to what matters, and the icon system for its nodes.</p>
+          <button class="pill xp" type="button" aria-expanded="false"><svg class="xi" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 20.5H5A2 2 0 0 1 3 18.5V5A2 2 0 0 1 5 3h13.5a2 2 0 0 1 2 2v5.5"/><rect x="13" y="13.5" width="8" height="7" rx="1.6"/><g class="xa"><path d="M10.5 10.5 6.5 6.5"/><path d="M6.5 10V6.5H10"/></g></svg><span class="xl">Expand detail</span></button>
+          <div class="pill hold" aria-hidden="true"><svg class="hi" viewBox="0 0 24 24" aria-hidden="true"><circle class="hr" cx="12" cy="6.4" r="3.9"/><path d="M10.4 14.2V6.6a1.6 1.6 0 0 1 3.2 0v5.3l3.6.7a2 2 0 0 1 1.6 2.2l-.6 4.2a2.5 2.5 0 0 1-2.5 2.1h-3.5a2.5 2.5 0 0 1-2-1l-2.7-3.6a1.4 1.4 0 0 1 2.1-1.8z"/><g class="hl"><path d="M5.4 6.4H1.6"/><path d="M3.2 4.8 1.6 6.4 3.2 8"/></g><g class="hrr"><path d="M18.6 6.4h3.8"/><path d="M20.8 4.8l1.6 1.6-1.6 1.6"/></g></svg><span>Hold anywhere to expand</span></div>
+        </div>
+      </div>
+
+      <div class="beat" data-device="laptop" data-screen="borrower">
+        <div class="copy">
+          <div class="eyebrow cx">JMJ Financial · 2019–23</div>
+          <h2 class="display cx">Borrower<br>Portal</h2>
+          <p class="sub cx">A compliance-heavy loan flow, from document upload to 1003, credit and grading, clear enough for a first-time borrower to trust.</p>
+          <button class="pill xp" type="button" aria-expanded="false"><svg class="xi" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 20.5H5A2 2 0 0 1 3 18.5V5A2 2 0 0 1 5 3h13.5a2 2 0 0 1 2 2v5.5"/><rect x="13" y="13.5" width="8" height="7" rx="1.6"/><g class="xa"><path d="M10.5 10.5 6.5 6.5"/><path d="M6.5 10V6.5H10"/></g></svg><span class="xl">Expand detail</span></button>
+          <div class="pill hold" aria-hidden="true"><svg class="hi" viewBox="0 0 24 24" aria-hidden="true"><circle class="hr" cx="12" cy="6.4" r="3.9"/><path d="M10.4 14.2V6.6a1.6 1.6 0 0 1 3.2 0v5.3l3.6.7a2 2 0 0 1 1.6 2.2l-.6 4.2a2.5 2.5 0 0 1-2.5 2.1h-3.5a2.5 2.5 0 0 1-2-1l-2.7-3.6a1.4 1.4 0 0 1 2.1-1.8z"/><g class="hl"><path d="M5.4 6.4H1.6"/><path d="M3.2 4.8 1.6 6.4 3.2 8"/></g><g class="hrr"><path d="M18.6 6.4h3.8"/><path d="M20.8 4.8l1.6 1.6-1.6 1.6"/></g></svg><span>Hold anywhere to expand</span></div>
+        </div>
+      </div>
+
+      <div class="beat" data-device="laptop" data-screen="investor">
+        <div class="copy">
+          <div class="eyebrow cx">JMJ Financial · Prototype</div>
+          <h2 class="display cx">investor.loan</h2>
+          <p class="sub cx">A pitch for real-estate partners to refer investors and track their commissions. I contributed design to the prototype; it stayed a pitch and didn't ship.</p>
+          <button class="pill xp" type="button" aria-expanded="false"><svg class="xi" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 20.5H5A2 2 0 0 1 3 18.5V5A2 2 0 0 1 5 3h13.5a2 2 0 0 1 2 2v5.5"/><rect x="13" y="13.5" width="8" height="7" rx="1.6"/><g class="xa"><path d="M10.5 10.5 6.5 6.5"/><path d="M6.5 10V6.5H10"/></g></svg><span class="xl">Expand detail</span></button>
+          <div class="pill hold" aria-hidden="true"><svg class="hi" viewBox="0 0 24 24" aria-hidden="true"><circle class="hr" cx="12" cy="6.4" r="3.9"/><path d="M10.4 14.2V6.6a1.6 1.6 0 0 1 3.2 0v5.3l3.6.7a2 2 0 0 1 1.6 2.2l-.6 4.2a2.5 2.5 0 0 1-2.5 2.1h-3.5a2.5 2.5 0 0 1-2-1l-2.7-3.6a1.4 1.4 0 0 1 2.1-1.8z"/><g class="hl"><path d="M5.4 6.4H1.6"/><path d="M3.2 4.8 1.6 6.4 3.2 8"/></g><g class="hrr"><path d="M18.6 6.4h3.8"/><path d="M20.8 4.8l1.6 1.6-1.6 1.6"/></g></svg><span>Hold anywhere to expand</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="outro" id="contact">
+    <h2 class="display">Want the long version?</h2>
+    <p class="sub">Each of these has a real case study behind it. Currently @ BLDG, open to fintech and AI-native teams.</p>
+    <a class="pill" href="mailto:edwinwe@gmail.com">Get in touch →</a>
+    <div class="meta">Coeur d'Alene, ID · Remote-first · edwinwe@gmail.com</div>
+  </section>
+
+<script src="assets/gsap.min.js"></script>
+<script src="assets/ScrollTrigger.min.js"></script>
+<script src="assets/lenis.min.js"></script>
+<script>
+  /* Drop real footage in here: {type:'video', src:'assets/skematic.mp4'} plays on loop while its beat is on screen. */
+  const SCREENS = {
+    magic:   {type:'video', src:'assets/mm-home.mp4', poster:'assets/mm-home-poster.jpg', real:true},
+    mmpolicy:{type:'video', src:'assets/mm-policy.mp4', poster:'assets/mm-policy-poster.jpg', crop:[0.07,0.916], bg:'#0d0f0e', real:true},
+    skmbrand:{type:'video', src:'assets/skm-brand.mp4', poster:'assets/skm-brand-poster.jpg', real:true},
+    skematic:{type:'video', src:'assets/skm-pathway.mp4', poster:'assets/skm-pathway-poster.jpg', crop:[0.11,0.889], bg:'#ebf0f3', real:true},
+    decipher:{type:'video', src:'assets/dec-graph.mp4', poster:'assets/dec-graph-poster.jpg', crop:[0.045,0.937], bg:'#070909', real:true},
+    borrower:{type:'video', src:'assets/bp-release.mp4', poster:'assets/bp-release-poster.jpg', bg:'#1865cb', real:true},
+    investor:{type:'video', src:'assets/il-reel.mp4', poster:'assets/il-reel-poster.jpg', bg:'#016f53', real:true}
+  };
+  function screenHTML(key){
+    const s=SCREENS[key]; if(!s) return '';
+    // real footage shows clean, with no chip; only unfinished placeholder screens are labelled
+    const tag = s.real ? '' : '<div class="scr-tag">Placeholder</div>';
+    let inner;
+    if(s.type==='mmloop'){
+      inner = `<div class="mmloop"><img class="fa" src="assets/mm-a.png" alt=""><img class="fb" src="assets/mm-b.png" alt=""></div>`;
+    } else if(s.type==='video'){
+      if(s.crop){
+        // crop:[left,right] as fractions of the recording's width: that slice fills the screen edge to edge,
+        // pinned to the top, so the demo reads full size and only the bottom runs off
+        const w = s.crop[1]-s.crop[0];
+        inner = `<div style="position:absolute;inset:0;overflow:hidden;background:${s.bg||'#1a1a1c'};"><video src="${s.src}" ${s.poster?`poster="${s.poster}"`:''} muted loop playsinline preload="auto" style="position:absolute;top:0;left:${(-s.crop[0]/w*100).toFixed(3)}%;width:${(100/w).toFixed(3)}%;height:auto;display:block;"></video></div>`;
+      } else {
+        inner = `<video src="${s.src}" ${s.poster?`poster="${s.poster}"`:''} muted loop playsinline preload="auto" style="width:100%;height:100%;object-fit:${s.fit||'cover'};display:block;background:${s.bg||'#1a1a1c'};"></video>`;
+      }
+    } else {
+      inner = `<div class="demoscreen"><div class="scan"></div>
+        <div class="skel"><div class="skrow w55"></div><div class="skrow w40"></div><div class="skblock"></div><div class="skrow w70"></div><div class="skrow w30"></div></div>
+        <div class="label"><div class="pl"><span class="play">▶</span>${s.title} · UI demo loop</div><small>drop a screen recording · GIF / MP4</small></div></div>`;
+    }
+    return `${tag}<div class="inner">${inner}</div><div class="dim"></div>`;
+  }
+
+  const stage=document.getElementById('stage');
+  const laptop=document.getElementById('laptop');
+  const laptopScreen=document.getElementById('laptopScreen');
+  const beats=[...document.querySelectorAll('.beat')];
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // one stacked layer per beat, built once, so screens never blink to black between beats
+  const layers = beats.map((beat,i)=>{
+    const el=document.createElement('div');
+    el.className='layer'; el.dataset.key=beat.dataset.screen; el.style.zIndex=i+1;
+    el.style.background=(SCREENS[beat.dataset.screen]&&SCREENS[beat.dataset.screen].bg)||'#0c0c0e';
+    el.innerHTML=screenHTML(beat.dataset.screen);
+    laptopScreen.appendChild(el);
+    return el;
+  });
+
+  // playback: only the screen on show runs (Magic Mirror loop, videos)
+  let mmTimer=null, current=-1;
+  function stopPlayback(){
+    if(mmTimer){ clearTimeout(mmTimer); mmTimer=null; }
+    layers.forEach(l=>{ l.querySelectorAll('video').forEach(v=>v.pause()); const mm=l.querySelector('.mmloop'); if(mm) mm.classList.remove('on'); });
+  }
+  function startPlayback(i){
+    const l=layers[i]; if(!l) return;
+    const mm=l.querySelector('.mmloop');
+    if(mm && !reduce){
+      const tick=(on)=>{ mm.classList.toggle('on', on); mmTimer=setTimeout(()=>tick(!on), on?2800:2000); };
+      mmTimer=setTimeout(()=>tick(true), 900);
+    }
+    l.querySelectorAll('video').forEach(v=>{ v.currentTime=0; const p=v.play(); if(p) p.catch(()=>{}); });
+  }
+  function activate(i){
+    if(i===current) return;
+    current=i;
+    beats.forEach((b,j)=>b.classList.toggle('active', j===i));
+    stopPlayback(); startPlayback(i);
+  }
+
+  function ioInit(){
+    document.body.classList.add('nogsap');
+    layers.forEach((l,i)=>{ l.style.opacity = i===0?1:0; l.style.transition='opacity .5s ease'; });
+    const io=new IntersectionObserver((es)=>{es.forEach(e=>{
+      const i=beats.indexOf(e.target);
+      if(e.isIntersecting){ layers.forEach((l,j)=>l.style.opacity = j===i?1:0); activate(i); }
+      else e.target.classList.remove('active');
+    });},{rootMargin:'-45% 0px -45% 0px'});
+    beats.forEach(b=>io.observe(b));
+    const sIO=new IntersectionObserver((es)=>{es.forEach(e=>stage.classList.toggle('live', e.isIntersecting));},{rootMargin:'-8% 0px -8% 0px'});
+    sIO.observe(document.getElementById('story'));
+    activate(0);
+  }
+
+  function gsapInit(){
+    gsap.registerPlugin(ScrollTrigger);
+
+    // inertia scroll: the page glides and settles instead of tracking the wheel 1:1
+    const lenis = new Lenis({lerp:0.085, wheelMultiplier:0.9, smoothWheel:true});
+    window.__lenis = lenis;
+    lenis.on('scroll', ScrollTrigger.update);
+    gsap.ticker.add(t=>lenis.raf(t*1000));
+    gsap.ticker.lagSmoothing(0);
+    // step scroll: every scroll gesture moves exactly one stop (hero, each project, contact)
+    // and glides there on the same ease, landing the project dead centre.
+    const expoOut = t => t===1 ? 1 : 1 - Math.pow(2, -10*t);
+    const STEP_DUR = 0.95;          // full glide; the move is visually done well before the tail ends
+    const READY = 0.36;             // a new step may start once this share of the glide has passed
+    let animating = false, animStart = 0, idx = 0;
+    let acc = 0, lastWheel = 0, lastAbs = 0, gestureUsed = false;
+    const stops = ()=>{
+      const vh = window.innerHeight, max = document.documentElement.scrollHeight - vh;
+      const top = el => el.getBoundingClientRect().top + window.scrollY;
+      return [0, ...beats.map(b=>top(b) + b.offsetHeight/2 - vh/2), top(document.getElementById('contact'))]
+        .map(p=>Math.round(Math.max(0, Math.min(max, p))));
+    };
+    const nearest = ()=>{ const y = window.scrollY, s = stops(); let k = 0; s.forEach((p,i)=>{ if(Math.abs(p-y) < Math.abs(s[k]-y)) k = i; }); return k; };
+    const canStep = ()=> !animating || (performance.now() - animStart) > STEP_DUR*1000*READY;
+    function goTo(k, dur){
+      const s = stops(); k = Math.max(0, Math.min(s.length-1, k));
+      idx = k;
+      if(Math.abs(s[k] - window.scrollY) < 2 && !animating) return;
+      animating = true; animStart = performance.now();
+      lenis.scrollTo(s[k], {duration:dur||STEP_DUR, easing:expoOut, force:true,
+        onComplete:()=>{ animating = false; }});
+    }
+    // while a glide is running, count from the stop it's heading to, so quick inputs chain cleanly
+    const step = d => goTo((animating ? idx : nearest()) + d);
+    lenis.options.virtualScroll = ()=> false;   // Lenis only animates; input is handled here
+    window.__settle = ()=>{ touching = false; goTo(nearest(), 0.3); };
+
+    window.addEventListener('wheel', e=>{
+      e.preventDefault();
+      if(window.__holding) return;
+      const now = performance.now(), abs = Math.abs(e.deltaY);
+      if(window.__xp.on){ window.__xp.collapse(); gestureUsed = true; lastWheel = now; lastAbs = abs; return; }
+      const sameGesture = now - lastWheel < 160;
+      lastWheel = now;
+      if(abs >= 60 && e.deltaMode === 0 || e.deltaMode === 1){
+        // mouse wheel: each notch is its own step, as soon as the last glide is far enough along
+        if(canStep()) step(Math.sign(e.deltaY));
+        lastAbs = abs; return;
+      }
+      // trackpad: one step per swipe. Momentum (falling deltas) is ignored; a fresh swipe
+      // shows up as deltas rising again and is accepted right away.
+      if(sameGesture && gestureUsed){
+        const fresh = abs > lastAbs*1.6 + 6 && abs > 14;
+        lastAbs = abs;
+        if(fresh && canStep()){ acc = 0; step(Math.sign(e.deltaY)); }
+        return;
+      }
+      if(!sameGesture){ acc = 0; gestureUsed = false; }
+      lastAbs = abs; acc += e.deltaY;
+      if(Math.abs(acc) > 24 && canStep()){ step(Math.sign(acc)); acc = 0; gestureUsed = true; }
+    }, {passive:false});
+
+    // touch: the page follows the thumb while it's down, then settles one stop in the direction of the
+    // swipe (or back where it started if the swipe was small and slow). One stop per swipe, never a reverse snap.
+    const TOUCH_DUR = 0.7;
+    let touching = false, tStartY = 0, tLastY = 0, tStartScroll = 0, tBase = 0, tSamples = [];
+    window.addEventListener('touchstart', e=>{
+      if(e.touches.length > 1){ touching = false; return; }
+      if(window.__xp.on){ touching = false; window.__xp.collapse(); return; }
+      touching = true;
+      tStartY = tLastY = e.touches[0].clientY;
+      tBase = animating ? idx : nearest();          // the stop this swipe is measured from
+      animating = false;                             // the thumb takes over from any glide in progress
+      tStartScroll = window.scrollY;
+      tSamples = [{y:tStartY, t:performance.now()}];
+    }, {passive:true});
+    window.addEventListener('touchmove', e=>{
+      if(!touching){ return; }
+      e.preventDefault();
+      if(window.__holding) return;
+      const y = e.touches[0].clientY; tLastY = y;
+      const now = performance.now();
+      tSamples.push({y, t:now}); while(tSamples.length > 12) tSamples.shift();
+      // follow the finger 1:1 at first, with gentle resistance as it nears the next stop
+      const s = stops(), dy = tStartY - y;
+      const next = s[Math.max(0, Math.min(s.length-1, tBase + Math.sign(dy)))];
+      const room = Math.max(1, Math.abs(next - s[tBase]));
+      const pull = Math.abs(dy), eased = room*0.55*(1 - Math.exp(-pull/(room*0.55)));
+      lenis.scrollTo(tStartScroll + Math.sign(dy)*eased, {immediate:true, force:true});
+    }, {passive:false});
+    const touchEnd = ()=>{
+      if(!touching) return; touching = false;
+      if(window.__holding) return;
+      const dy = tStartY - tLastY;
+      // release speed over the last ~120ms of the gesture
+      const b = tSamples[tSamples.length-1];
+      const a = tSamples.find(p=>b.t - p.t <= 120) || tSamples[0];
+      const v = (b.t > a.t) ? (a.y - b.y)/(b.t - a.t) : 0;   // px per ms, + = swiping up (forward)
+      const far = Math.abs(dy) > window.innerHeight*0.06;
+      const flick = Math.abs(v) > 0.2 && Math.abs(dy) > 10;
+      if(far || flick){ goTo(tBase + Math.sign(flick ? v : dy), TOUCH_DUR); }
+      else goTo(tBase, TOUCH_DUR*0.8);
+    };
+    window.addEventListener('touchend', touchEnd, {passive:true});
+    window.addEventListener('touchcancel', touchEnd, {passive:true});
+
+    window.addEventListener('keydown', e=>{
+      const down = ['ArrowDown','PageDown',' '].includes(e.key) && !e.shiftKey;
+      const up = ['ArrowUp','PageUp'].includes(e.key) || (e.key===' ' && e.shiftKey);
+      if((e.key===' '||e.key==='Enter') && e.target.closest && e.target.closest('button,a')) return;
+      if(e.key==='Home'){ e.preventDefault(); goTo(0); return; }
+      if(e.key==='End'){ e.preventDefault(); goTo(99); return; }
+      if(!down && !up) return;
+      e.preventDefault();
+      if(window.__xp.on){ window.__xp.collapse(); return; }
+      if(canStep()) step(down ? 1 : -1);
+    });
+
+    // scrollbar drags and resizes still land on a stop
+    let settleT = null;
+    window.addEventListener('scroll', ()=>{ if(animating || touching) return; clearTimeout(settleT); settleT = setTimeout(()=>{ if(!animating) goTo(nearest()); }, 220); }, {passive:true});
+    window.addEventListener('resize', ()=>{ clearTimeout(settleT); settleT = setTimeout(()=>goTo(nearest()), 250); });
+
+    document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
+      const id=a.getAttribute('href'); e.preventDefault();
+      if(id==='#story') goTo(1); else if(id.length>1){ const t=document.querySelector(id); if(t) goTo(stops().indexOf(Math.round(t.getBoundingClientRect().top+window.scrollY))); }
+    }));
+
+    // hero copy drifts up and softens as you leave it, so the rising laptop never fights the headline
+    gsap.to('.hero h1', {y:-70, opacity:0, ease:'none',
+      scrollTrigger:{trigger:'#hero', start:'top top', end:'65% top', scrub:true}});
+    gsap.to('.hero .lede', {y:-40, opacity:0, ease:'none',
+      scrollTrigger:{trigger:'#hero', start:'top top', end:'45% top', scrub:true}});
+
+    // rise-to-pin: answers the first scroll right away, then decelerates and settles into its pinned spot
+    gsap.set(laptop,{yPercent:-50, transformOrigin:'center center'});
+    const peekX = ()=> (window.innerWidth/2) - (laptop.offsetLeft + laptop.offsetWidth/2); // centre the peek on any width
+    const isMobile = ()=> window.innerWidth <= 760;
+    gsap.fromTo(laptop, {x:peekX, y:()=>window.innerHeight*(isMobile()?0.6:0.46), scale:()=>isMobile()?0.78:0.62},
+      {x:0, y:0, scale:1, ease:'power2.out',
+      scrollTrigger:{trigger:'#hero', start:'top top', end:'bottom top', scrub:true, invalidateOnRefresh:true}});
+    // leave as the closing section arrives
+    // explicit start values: a plain .to() captured the hero's peek position as its start,
+    // so scrolling back up from the contact section sent the laptop below the fold
+    gsap.fromTo(laptop, {y:0, opacity:1}, {y:()=>-window.innerHeight*0.6, opacity:0, ease:'power1.in', immediateRender:false,
+      scrollTrigger:{trigger:'#contact', start:'top bottom', end:'top center', scrub:true, invalidateOnRefresh:true}});
+
+    // screens: each new screen wipes up from the bottom edge while the old one sinks back and dims,
+    // tied to the same stretch of scroll where the new copy rises in
+    layers.forEach((l,i)=>{
+      if(i===0){ gsap.set(l,{clipPath:'inset(0% 0% 0% 0%)'}); return; }
+      gsap.set(l,{clipPath:'inset(100% 0% 0% 0%)'});
+      const prev=layers[i-1];
+      const tl=gsap.timeline({scrollTrigger:{trigger:beats[i], start:'top 78%', end:'top 32%', scrub:true}});
+      tl.to(l, {clipPath:'inset(0% 0% 0% 0%)', ease:'power2.inOut', duration:1}, 0)
+        .fromTo(l.querySelector('.inner'), {scale:1.06, yPercent:0}, {scale:1, yPercent:0, ease:'power2.out', duration:1}, 0)
+        .to(prev.querySelector('.inner'), {scale:1.04, yPercent:0, ease:'power2.in', duration:1}, 0)
+        .to(prev.querySelector('.dim'), {opacity:0.65, ease:'none', duration:1}, 0);
+    });
+
+    // copy: staggered so the outgoing title is nearly gone before the next one arrives
+    beats.forEach((beat,i)=>{
+      const copy=beat.querySelector('.copy');
+      const tl=gsap.timeline({scrollTrigger:{trigger:beat, start:'top 88%', end:'bottom 12%', scrub:true}});
+      tl.fromTo(copy, {opacity:0, y:56}, {opacity:1, y:0, duration:0.24, ease:'power3.out'}, 0.08)
+        .to(copy, {opacity:0, y:-48, duration:0.2, ease:'power2.in'}, 0.55)
+        .to({}, {duration:0.25}, 0.75);
+      ScrollTrigger.create({trigger:beat, start:'top 55%', end:'bottom 55%',
+        onEnter:()=>activate(i), onEnterBack:()=>activate(i)});
+    });
+    activate(0);
+    ScrollTrigger.refresh();
+  }
+  /* Expand detail: the active project's copy slides off to the left and the laptop grows to full size at centre.
+     The laptop's own transform belongs to the scroll animation, so the expansion runs on its inner wrapper (#lx). */
+  const lx = document.getElementById('lx');
+  const dock = document.getElementById('xDock');
+  let expanded = false;
+  const XDUR = reduce ? 0 : 0.95;
+  function setLabels(on){
+    document.querySelectorAll('.xp').forEach(b=>{ b.setAttribute('aria-expanded', on); b.querySelector('.xl').textContent = on ? 'Collapse detail' : 'Expand detail'; });
+  }
+  function expand(beat){
+    if(expanded || !window.gsap) return;
+    expanded = true; document.body.classList.add('expanded'); setLabels(true);
+    const vw = window.innerWidth, vh = window.innerHeight;
+    const r = lx.getBoundingClientRect();            // includes the base, which overhangs the lid
+    const outer = r.width * 1.18, s = Math.min((vw*0.9)/outer, (vh*0.84)/r.height);
+    const cx = r.left + r.width/2, cy = r.top + r.height/2;
+    const ps = gsap.getProperty(laptop,'scale') || 1;
+    gsap.to(lx, {x:(vw/2 - cx)/ps, y:(vh/2 - cy)/ps, scale:s/ps, duration:XDUR, ease:'expo.out', overwrite:true});
+    const parts = beat.querySelectorAll('.copy .cx, .copy .xp');
+    const push = beat.querySelector('.copy').getBoundingClientRect().right + 80;
+    gsap.to(parts, {x:-push, opacity:0, duration:XDUR*0.8, ease:'power3.inOut', stagger:0.045, overwrite:true});
+    setTimeout(()=>{ try{ dock.focus({preventScroll:true}); }catch(e){} }, reduce ? 0 : 400);
+  }
+  function collapse(){
+    if(!expanded) return;
+    expanded = false; document.body.classList.remove('expanded'); setLabels(false);
+    gsap.to(lx, {x:0, y:0, scale:1, duration:XDUR*0.85, ease:'expo.out', overwrite:true});
+    gsap.to('.copy .cx, .copy .xp', {x:0, opacity:1, duration:XDUR*0.75, ease:'power3.out', stagger:{each:0.04, from:'end'}, overwrite:true, delay:XDUR*0.12});
+  }
+  window.__xp = { get on(){ return expanded; }, collapse };
+  beats.forEach(beat=>beat.querySelector('.copy .xp').addEventListener('click', ()=> expanded ? collapse() : expand(beat)));
+  dock.addEventListener('click', collapse);
+  window.addEventListener('keydown', e=>{ if(e.key==='Escape') collapse(); });
+
+  /* Mobile: press and hold anywhere on the screen. The laptop zooms well past full size, centred; sliding the finger
+     left or right looks across the screen like a magnifier; lifting the finger returns everything to rest.
+     A hold that starts moving (more than 10px) before it kicks in is treated as a swipe instead. */
+  const hint = document.getElementById('hHint'), hintTx = document.getElementById('hHintTx');
+  const mobileLayout = matchMedia('(max-width:760px)');
+  window.__holding = false;
+  let hintT = null;
+  function flashHint(txt, ms){ hintTx.textContent = txt; hint.classList.add('on'); clearTimeout(hintT); if(ms) hintT = setTimeout(()=>hint.classList.remove('on'), ms); }
+  let hp = null;   // the press in progress: {id, x0, y0, beat, timer, zoomed, geo, panTo, onCue}
+  function zoomIn(){
+    const beat = hp.beat, cue = beat.querySelector('.hold');
+    hp.zoomed = true; window.__holding = true; document.body.classList.add('holding');
+    if(window.__settle) window.__settle();
+    try{ navigator.vibrate && navigator.vibrate(8); }catch(err){}
+    const vw = window.innerWidth, vh = window.innerHeight;
+    const r = lx.getBoundingClientRect();
+    const s = Math.min((vh*0.62)/r.height, 3.4);
+    const w = r.width*1.18*s;
+    hp.geo = { bx:(vw/2 - (r.left + r.width/2)), by:(vh*0.53 - (r.top + r.height/2)), max: Math.max(0, (w - vw)/2 + 14), vw };
+    gsap.to(lx, {x: hp.geo.bx, y: hp.geo.by, scale: s, duration: reduce?0:0.7, ease:'expo.out', overwrite:true});
+    hp.panTo = gsap.quickTo(lx, 'x', {duration:0.55, ease:'power3.out'});
+    gsap.to(beat.querySelectorAll('.copy .cx'), {opacity:0, y:14, duration:0.3, ease:'power2.out', overwrite:true});
+    if(cue) gsap.to(cue, {opacity:0, duration:0.25, overwrite:true});
+    flashHint('Slide to look around', 0);
+  }
+  function zoomOut(beat){
+    const cue = beat.querySelector('.hold');
+    document.body.classList.remove('holding');
+    gsap.to(lx, {x:0, y:0, scale:1, duration: reduce?0:0.6, ease:'expo.out', overwrite:true});
+    gsap.to(beat.querySelectorAll('.copy .cx'), {opacity:1, y:0, duration:0.45, ease:'power3.out', delay:0.12, overwrite:true});
+    if(cue) gsap.to(cue, {opacity:1, duration:0.35, delay:0.15, overwrite:true});
+    hint.classList.remove('on');
+    setTimeout(()=>{ window.__holding = false; }, 60);
+  }
+  window.addEventListener('contextmenu', e=>{ if(mobileLayout.matches) e.preventDefault(); });
+  window.addEventListener('pointerdown', e=>{
+    if(!window.gsap || !mobileLayout.matches || hp || e.button > 0 || !e.isPrimary) return;
+    if(e.target.closest && e.target.closest('a, button, .nav, #pv')) return;
+    const beat = beats[current]; if(!beat) return;
+    hp = { id:e.pointerId, x0:e.clientX, y0:e.clientY, beat, zoomed:false, onCue: !!(e.target.closest && e.target.closest('.hold')) };
+    hp.timer = setTimeout(()=>{ if(hp) zoomIn(); }, 220);
+  });
+  window.addEventListener('pointermove', e=>{
+    if(!hp || e.pointerId !== hp.id) return;
+    if(!hp.zoomed){
+      if(Math.hypot(e.clientX - hp.x0, e.clientY - hp.y0) > 10){ clearTimeout(hp.timer); hp = null; }   // it's a swipe
+      return;
+    }
+    // finger position picks the part of the screen to look at; where the finger started = centre of the screen
+    const f = Math.min(1, Math.max(0, 0.5 + (e.clientX - hp.x0) / (hp.geo.vw*0.7)));
+    hp.panTo(hp.geo.bx + (0.5 - f)*2*hp.geo.max);
+  });
+  const pressEnd = e=>{
+    if(!hp || e.pointerId !== hp.id) return;
+    clearTimeout(hp.timer);
+    if(hp.zoomed) zoomOut(hp.beat);
+    else if(hp.onCue) flashHint('Press and hold', 1300);
+    hp = null;
+  };
+  window.addEventListener('pointerup', pressEnd);
+  window.addEventListener('pointercancel', pressEnd);
+
+  function setPreview(v){ try{ localStorage.setItem('ssPreview', v?'1':'0'); }catch(e){} location.reload(); }
+
+  function previewInit(){
+    // 14-inch MacBook Pro default viewport, 6.5-inch phone viewport (iPhone 11 Pro Max class)
+    const DEV=[{id:'laptop',name:'14-inch laptop',w:1512,h:982},{id:'phone',name:'6.5-inch phone',w:414,h:896}];
+    const pv=document.createElement('div'); pv.id='pv';
+    pv.innerHTML=`<div class="bar"><b>Device preview</b><div class="acts">
+        <button type="button" id="pvReload">Reload both</button><button type="button" id="pvTop">Back to top</button><button type="button" id="pvExit">Full page</button></div></div>`+
+      DEV.map(d=>`<div class="dev"><div class="lbl"><span>${d.name}</span><span id="pvs-${d.id}">${d.w} × ${d.h}</span></div>
+        <div class="vp ${d.id==='phone'?'ph':''}" id="pvv-${d.id}"><iframe name="ss-embed-${d.id}" title="${d.name} preview" src="index.html" width="${d.w}" height="${d.h}"></iframe></div></div>`).join('')+
+      `<div class="note">Scroll inside each screen. Both frames run the live page. Mobile layout isn't designed yet, so the phone shows the desktop layout squeezed.</div>`;
+    document.body.appendChild(pv);
+    const fit=()=>{
+      const avail=pv.clientWidth-32-14;
+      DEV.forEach(d=>{
+        const s = d.id==='laptop' ? Math.min(1, avail/d.w) : Math.min(1, avail/d.w, Math.max(0.5, (window.innerHeight*0.78)/d.h));
+        const vp=document.getElementById('pvv-'+d.id), f=vp.querySelector('iframe');
+        vp.style.width=(d.w*s)+'px'; vp.style.height=(d.h*s)+'px'; f.style.transform=`scale(${s})`;
+        document.getElementById('pvs-'+d.id).textContent=`${d.w} × ${d.h} · shown at ${Math.round(s*100)}%`;
+      });
+    };
+    const pvRO=new ResizeObserver(fit); pvRO.observe(pv); fit();
+    const frames=()=>[...pv.querySelectorAll('iframe')];
+    document.getElementById('pvReload').onclick=()=>frames().forEach(f=>{ try{ f.contentWindow.location.reload(); }catch(e){ f.src=f.src; } });
+    document.getElementById('pvTop').onclick=()=>frames().forEach(f=>{ try{ const w=f.contentWindow; if(w.__lenis) w.__lenis.scrollTo(0,{immediate:true}); else w.scrollTo(0,0); }catch(e){} });
+    document.getElementById('pvExit').onclick=()=>setPreview(false);
+  }
+
+  if(window.__PREVIEW){ previewInit(); }
+  else {
+    if(window.gsap && window.Lenis && !reduce){ gsapInit(); } else { ioInit(); }
+  }
+</script>
+</body>
+</html>
